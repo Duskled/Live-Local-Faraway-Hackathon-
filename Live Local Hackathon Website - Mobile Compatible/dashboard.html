@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | LiveLocal</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <aside class="sidebar">
+
+        <div class="sidebar-logo">
+    <a href="index.html">
+        <h2>LiveLocal</h2>
+    </a>
+</div>
+
+        <nav class="sidebar-nav">
+
+            <a href="dashboard.html" class="nav-item active">Dashboard</a>
+            <a href="map.html" class="nav-item">Map View</a>
+            <a href="demand.html" class="nav-item">Demand Center</a>
+            <a href="notifications.html" class="nav-item">Notifications</a>
+            <a href="vendor.html" class="nav-item">Vendor Dashboard</a>
+
+        </nav>
+
+    </aside>
+
+    <main class="main-content">
+
+        <div class="mobile-header">
+<a href="index.html">
+    <h2>LiveLocal</h2>
+</a>
+    <button id="menuToggle" class="hamburger">
+        ☰
+    </button>
+
+</div>
+
+        <div class="topbar">
+
+            <div>
+                <h1>Nearby Services</h1>
+                <p>Discover businesses and services around you in real time.</p>
+            </div>
+
+            <div class="location-box" id="locationBox">
+                Detecting your location...
+            </div>
+
+        </div>
+
+        <section class="search-section">
+
+            <input
+                type="text"
+                placeholder="Search nearby services..."
+                class="search-input"
+            >
+
+        </section>
+
+        <section class="filter-section">
+
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="food">Food</button>
+            <button class="filter-btn" data-category="grocery">Grocery</button>
+            <button class="filter-btn" data-category="healthcare">Healthcare</button>
+            <button class="filter-btn" data-category="transport">Transport</button>
+            <button class="filter-btn" data-category="utilities">Utilities</button>
+            <button class="filter-btn" data-category="mobile">Mobile Vendors</button>
+
+        </section>
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <h2>20+</h2>
+                <p>Nearby Services</p>
+            </div>
+
+            <div class="stat-card">
+                <h2>8</h2>
+                <p>Mobile Vendors</p>
+            </div>
+
+            <div class="stat-card">
+                <h2>5</h2>
+                <p>Demand Hotspots</p>
+            </div>
+
+            <div class="stat-card">
+                <h2>12</h2>
+                <p>Active Alerts</p>
+            </div>
+
+        </section>
+
+        <section class="services-section">
+
+            <div class="section-heading">
+                <h2>Nearby Services</h2>
+            </div>
+
+            <div class="services-grid">
+
+                <div class="service-card" data-category="grocery">
+                    <h3>GreenMart Grocery</h3>
+                    <p class="distance">Calculating distance...</p>
+                    <span class="status available">Open Now</span>
+                    <div class="card-actions">
+                        <button class="view-details">View Details</button>
+                    </div>
+                </div>
+
+                <div class="service-card" data-category="healthcare">
+                    <h3>City Pharmacy</h3>
+                    <p class="distance">Calculating distance...</p>
+                    <span class="status available">Open Now</span>
+                    <div class="card-actions">
+                        <button class="view-details">View Details</button>
+                    </div>
+                </div>
+
+                <div class="service-card" data-category="food mobile">
+                    <h3>Ice Cream Cart</h3>
+                    <p class="distance">Calculating distance...</p>
+                    <span class="status moving">Moving Nearby</span>
+                    <div class="card-actions">
+                        <button class="view-details">View Details</button>
+                        <button class="raise-demand">Raise Demand</button>
+                    </div>
+                </div>
+
+                <div class="service-card" data-category="food">
+                    <h3>Vegetable Vendor</h3>
+                    <p class="distance">Calculating distance...</p>
+                    <span class="status available">Available</span>
+                    <div class="card-actions">
+                        <button class="view-details">View Details</button>
+                        <button class="raise-demand">Raise Demand</button>
+                    </div>
+                </div>
+
+                <div class="service-card" data-category="utilities">
+                    <h3>Water Tanker</h3>
+                    <p class="distance">Calculating distance...</p>
+                    <span class="status scheduled">Scheduled</span>
+                    <div class="card-actions">
+                        <button class="view-details">View Details</button>
+                        <button class="raise-demand">Raise Demand</button>
+                    </div>
+                </div>
+
+                <div class="service-card" data-category="healthcare">
+                    <h3>Community Clinic</h3>
+                    <p class="distance">Calculating distance...</p>
+                    <span class="status available">Open Now</span>
+                    <div class="card-actions">
+                        <button class="view-details">View Details</button>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="quick-actions">
+
+            <div class="action-card">
+                <h3>Open Live Map</h3>
+                <p>View all nearby services on the map.</p>
+                <a href="map.html">Open Map</a>
+            </div>
+
+            <div class="action-card">
+                <h3>Demand Center</h3>
+                <p>View service demand in your area.</p>
+                <a href="demand.html">View Demand</a>
+            </div>
+
+            <div class="action-card">
+                <h3>Notifications</h3>
+                <p>Stay updated with nearby services.</p>
+                <a href="notifications.html">Open Notifications</a>
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<div id="detailsPanel" class="details-panel"></div>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>

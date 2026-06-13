@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Map View | LiveLocal</title>
+
+    <link rel="stylesheet" href="css/map.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+    <link rel="stylesheet"
+        href="https://unpkg.com/leaflet-routing-machine@3.2.12/dist/leaflet-routing-machine.css" />
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <aside class="sidebar">
+
+        <div class="sidebar-logo">
+            <a href="index.html">
+                <h2>LiveLocal</h2>
+            </a>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <a href="dashboard.html" class="nav-item">Dashboard</a>
+            <a href="map.html" class="nav-item active">Map View</a>
+            <a href="demand.html" class="nav-item">Demand Center</a>
+            <a href="notifications.html" class="nav-item">Notifications</a>
+            <a href="vendor.html" class="nav-item">Vendor Dashboard</a>
+
+        </nav>
+
+    </aside>
+
+    <main class="main-content">
+
+        <div class="mobile-header">
+    <a href="index.html">
+    <h2>LiveLocal</h2>
+</a>
+    <button class="hamburger" id="hamburgerBtn">☰</button>
+</div>
+
+        <header class="topbar">
+
+            <h2>LiveLocal Map</h2>
+
+            <div class="search-wrapper">
+
+                <input type="text" id="mapSearch"
+                    placeholder="Search places..."
+                    class="map-search" />
+
+                <div id="searchResults" class="search-results"></div>
+
+            </div>
+
+            <div class="location-box" id="locationBox">
+                Detecting location...
+            </div>
+
+        </header>
+
+        <div id="map"></div>
+
+        <div id="infoPanel" class="info-panel hidden"></div>
+
+    </main>
+
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script src="https://unpkg.com/leaflet-routing-machine@3.2.12/dist/leaflet-routing-machine.js"></script>
+
+<script src="js/map.js"></script>
+
+</body>
+</html>

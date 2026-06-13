@@ -1,0 +1,402 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f6f7fb;
+    color: #111827;
+}
+
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 260px;
+    background: #111827;
+    color: white;
+    padding: 24px;
+    position: fixed;
+    height: 100%;
+}
+
+.sidebar-logo a {
+    text-decoration: none;
+}
+
+.sidebar-logo h2 {
+    color: #60a5fa;
+    margin-bottom: 30px;
+}
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.nav-item {
+    color: #cbd5e1;
+    text-decoration: none;
+    padding: 10px 12px;
+    border-radius: 10px;
+    transition: 0.2s;
+}
+
+.nav-item:hover,
+.nav-item.active {
+    background: #1f2937;
+    color: white;
+}
+
+.main-content {
+    margin-left: 260px;
+    width: 100%;
+    padding: 24px;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.topbar h1 {
+    font-size: 32px;
+    margin-bottom: 6px;
+}
+
+.topbar p {
+    color: #6b7280;
+}
+
+.status-pill {
+    background: #dcfce7;
+    color: #166534;
+    padding: 10px 16px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 20px;
+}
+
+.stat-card h2 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.stat-card p {
+    color: #6b7280;
+}
+
+.section-heading {
+    margin-bottom: 16px;
+}
+
+.section-heading h2 {
+    font-size: 22px;
+}
+
+.vendor-profile,
+.opportunities-section,
+.earnings-section,
+.quick-actions {
+    margin-bottom: 30px;
+}
+
+.profile-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 20px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.profile-card h3 {
+    margin-bottom: 6px;
+}
+
+.profile-card p {
+    color: #6b7280;
+}
+
+.profile-actions button {
+    border: none;
+    background: #dc2626;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.profile-actions button:hover {
+    background: #b91c1c;
+}
+
+.opportunity-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.opportunity-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 18px;
+    margin-top: 20px;
+}
+
+.opportunity-card h3 {
+    margin-bottom: 10px;
+}
+
+.opportunity-card p {
+    margin-bottom: 8px;
+    color: #6b7280;
+}
+
+.opportunity-badge {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.high {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.medium {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.low {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.accept-btn {
+    width: 100%;
+    border: none;
+    background: #2563eb;
+    color: white;
+    padding: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.accept-btn:hover {
+    background: #1d4ed8;
+}
+
+.earnings-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.earning-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 20px;
+}
+
+.earning-card h3 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.earning-card p {
+    color: #6b7280;
+}
+
+.action-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.action-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 20px;
+    text-decoration: none;
+    color: #111827;
+    text-align: center;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.action-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.action-button {
+    cursor: pointer;
+    font-family: inherit;
+    font-size: inherit;
+}
+
+.mobile-header{
+    display:none;
+}
+
+.hamburger{
+    display:none;
+
+    background:transparent;
+    border:none;
+
+    font-size:28px;
+    color:#111827;
+
+    cursor:pointer;
+}
+
+.mobile-header a{
+    text-decoration: none;
+}
+
+@media (max-width: 1100px) {
+
+    .stats-grid,
+    .opportunity-grid,
+    .earnings-grid,
+    .action-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width:768px){
+
+    .mobile-header{
+        display:flex;
+
+        justify-content:space-between;
+        align-items:center;
+
+        position:fixed;
+        top:0;
+        left:0;
+        right:0;
+
+        height:63px;
+
+        padding:0 16px;
+
+        background:rgba(255,255,255,0.92);
+        backdrop-filter:blur(14px);
+
+        border-bottom:1px solid rgba(229,231,235,0.7);
+
+        z-index:4000;
+    }
+
+    .mobile-header h2{
+        color:#2563eb;
+        font-weight:800;
+        letter-spacing:-0.5px;
+    }
+
+    .hamburger{
+        display:block;
+    }
+
+    .sidebar{
+        position:fixed;
+        top:0;
+        left:-260px;
+
+        width:260px;
+        height:100vh;
+
+        z-index:5000;
+
+        transition:left 0.3s ease;
+    }
+
+    .sidebar.open{
+        left:0;
+    }
+
+    .sidebar-nav{
+        display:flex;
+        flex-direction:column;
+        width:100%;
+        gap:10px;
+    }
+
+    .nav-item{
+        width:100%;
+    }
+
+    .main-content{
+        margin-left:0;
+        padding-top:90px;
+    }
+
+    .stats-grid,
+    .opportunity-grid,
+    .earnings-grid,
+    .action-grid{
+        grid-template-columns:1fr;
+    }
+
+    .profile-card{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:14px;
+    }
+
+}
+
+#serviceSelect {
+    width: 100%;
+    max-width: 390px;
+    padding: 14px 16px;
+    border: 1px solid #d1d5db;
+    border-radius: 12px;
+    background: white;
+    font-size: 15px;
+    font-family: inherit;
+    cursor: pointer;
+    outline: none;
+}
+
+.service-selector label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}

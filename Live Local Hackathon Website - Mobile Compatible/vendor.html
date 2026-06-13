@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vendor Dashboard | LiveLocal</title>
+
+<link rel="stylesheet" href="css/vendor.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+<aside class="sidebar">
+
+    <div class="sidebar-logo">
+        <a href="index.html">
+            <h2>LiveLocal</h2>
+        </a>
+    </div>
+
+    <nav class="sidebar-nav">
+
+        <a href="dashboard.html" class="nav-item">Dashboard</a>
+        <a href="map.html" class="nav-item">Map View</a>
+        <a href="demand.html" class="nav-item">Demand Center</a>
+        <a href="notifications.html" class="nav-item">Notifications</a>
+        <a href="vendor.html" class="nav-item active">Vendor Dashboard</a>
+
+    </nav>
+
+</aside>
+
+<main class="main-content">
+
+    <div class="mobile-header">
+    <a href="index.html">
+    <h2>LiveLocal</h2>
+</a>
+
+    <button id="menuBtn" class="hamburger">
+        ☰
+    </button>
+</div>
+
+    <div class="topbar">
+
+        <div>
+            <h1>Vendor Dashboard</h1>
+            <p>Track opportunities, demand hotspots and potential earnings.</p>
+        </div>
+
+        <div class="status-pill" id="vendorStatus">
+            Online
+        </div>
+
+    </div>
+
+    <section class="stats-grid">
+
+        <div class="stat-card">
+            <h2 id="activeRequests">0</h2>
+            <p>Active Requests</p>
+        </div>
+
+        <div class="stat-card">
+            <h2 id="demandScore">0</h2>
+            <p>Demand Score</p>
+        </div>
+
+        <div class="stat-card">
+            <h2 id="customersNearby">0</h2>
+            <p>Potential Customers</p>
+        </div>
+
+        <div class="stat-card">
+            <h2 id="earningPotential">₹0</h2>
+            <p>Revenue Opportunity</p>
+        </div>
+
+    </section>
+
+    <section class="vendor-profile">
+
+        <div class="section-heading">
+            <h2>Vendor Profile</h2>
+        </div>
+
+        <div class="profile-card">
+
+            <div>
+                <h3>Mobile Vendor</h3>
+                <p>Service Provider Account</p>
+            </div>
+
+            <div class="profile-actions">
+                <button id="toggleStatusBtn">
+                    Go Offline
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="opportunities-section">
+
+        <div class="section-heading">
+            <h2>Demand Opportunities</h2>
+        </div>
+
+        <div class="service-selector">
+
+    <label>Your Service</label>
+
+    <select id="serviceSelect">
+        <option value="">Select Service</option>
+        <option value="Ice Cream Cart">🍦 Ice Cream Cart</option>
+        <option value="Vegetable Vendor">🥦 Vegetable Vendor</option>
+        <option value="Water Tanker">💧 Water Tanker</option>
+        <option value="Juice Cart">🧃 Juice Cart</option>
+    </select>
+
+</div>
+
+        <div id="opportunityGrid" class="opportunity-grid">
+
+        </div>
+
+    </section>
+
+    <section class="earnings-section">
+
+        <div class="section-heading">
+            <h2>Earnings Forecast</h2>
+        </div>
+
+        <div class="earnings-grid">
+
+            <div class="earning-card">
+                <h3 id="todayEarnings">₹0</h3>
+                <p>Today</p>
+            </div>
+
+            <div class="earning-card">
+                <h3 id="weekEarnings">₹0</h3>
+                <p>This Week</p>
+            </div>
+
+            <div class="earning-card">
+                <h3 id="monthEarnings">₹0</h3>
+                <p>This Month</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="quick-actions">
+
+        <div class="section-heading">
+            <h2>Quick Actions</h2>
+        </div>
+
+        <div class="action-grid">
+
+            <a href="map.html" class="action-card">
+                📍 Open Map
+            </a>
+
+            <a href="demand.html" class="action-card">
+                📈 Demand Center
+            </a>
+
+            <a href="notifications.html" class="action-card">
+                🔔 Notifications
+            </a>
+
+            <button id="broadcastBtn" class="action-card action-button">
+                📢 Broadcast Availability
+            </button>
+
+        </div>
+
+    </section>
+
+</main>
+
+</div>
+
+<script src="js/vendor.js"></script>
+
+</body>
+</html>

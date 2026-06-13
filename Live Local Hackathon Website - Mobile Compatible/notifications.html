@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notifications | LiveLocal</title>
+
+<link rel="stylesheet" href="css/notifications.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+<aside class="sidebar">
+
+    <div class="sidebar-logo">
+        <a href="index.html">
+            <h2>LiveLocal</h2>
+        </a>
+    </div>
+
+    <nav class="sidebar-nav">
+
+        <a href="dashboard.html" class="nav-item">Dashboard</a>
+        <a href="map.html" class="nav-item">Map View</a>
+        <a href="demand.html" class="nav-item">Demand Center</a>
+        <a href="notifications.html" class="nav-item active">Notifications</a>
+        <a href="vendor.html" class="nav-item">Vendor Dashboard</a>
+
+    </nav>
+
+</aside>
+
+<main class="main-content">
+
+    <div class="mobile-header">
+    <a href="index.html">
+    <h2>LiveLocal</h2>
+</a>
+
+    <button id="menuBtn" class="hamburger">
+        ☰
+    </button>
+</div>
+
+    <div class="topbar">
+
+        <div>
+            <h1>Notifications</h1>
+            <p>Live updates from services, demand activity, and local alerts.</p>
+        </div>
+
+        <div class="status-pill">
+            Live Feed
+        </div>
+
+    </div>
+
+    <section class="stats-grid">
+
+        <div class="stat-card">
+            <h2 id="totalNotifications">0</h2>
+            <p>Total Notifications</p>
+        </div>
+
+        <div class="stat-card">
+            <h2 id="unreadNotifications">0</h2>
+            <p>Unread</p>
+        </div>
+
+        <div class="stat-card">
+            <h2 id="demandAlerts">0</h2>
+            <p>Demand Alerts</p>
+        </div>
+
+        <div class="stat-card">
+            <h2 id="serviceAlerts">0</h2>
+            <p>Nearby Services</p>
+        </div>
+
+    </section>
+
+    <section class="filter-section">
+
+        <button class="filter-btn active" data-filter="all">
+            All
+        </button>
+
+        <button class="filter-btn" data-filter="service">
+            Services
+        </button>
+
+        <button class="filter-btn" data-filter="demand">
+            Demand
+        </button>
+
+        <button class="filter-btn" data-filter="alert">
+            Alerts
+        </button>
+
+    </section>
+
+    <section class="notification-section">
+
+        <div class="section-heading">
+            <h2>Recent Activity</h2>
+        </div>
+
+        <div id="notificationList" class="notification-list">
+
+
+        </div>
+
+    </section>
+
+</main>
+
+</div>
+
+<script src="js/notifications.js"></script>
+
+</body>
+</html>

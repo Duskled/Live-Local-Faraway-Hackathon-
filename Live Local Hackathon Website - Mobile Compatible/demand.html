@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demand Center | LiveLocal</title>
+
+    <link rel="stylesheet" href="css/demand.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <aside class="sidebar">
+
+        <div class="sidebar-logo">
+            <a href="index.html">
+                <h2>LiveLocal</h2>
+            </a>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <a href="dashboard.html" class="nav-item">Dashboard</a>
+            <a href="map.html" class="nav-item">Map View</a>
+            <a href="demand.html" class="nav-item active">Demand Center</a>
+            <a href="notifications.html" class="nav-item">Notifications</a>
+            <a href="vendor.html" class="nav-item">Vendor Dashboard</a>
+
+        </nav>
+
+    </aside>
+
+    <main class="main-content">
+
+        <div class="mobile-header">
+
+    <a href="index.html">
+    <h2>LiveLocal</h2>
+</a>
+
+    <button id="menuBtn" class="hamburger">
+        ☰
+    </button>
+
+</div>
+
+        <div class="topbar">
+
+            <div>
+                <h1>Demand Center</h1>
+                <p>Track local demand and identify service opportunities.</p>
+            </div>
+
+            <div class="status-pill">
+                Live Demand Analytics
+            </div>
+
+        </div>
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <h2 id="totalRequests">0</h2>
+                <p>Total Requests</p>
+            </div>
+
+            <div class="stat-card">
+                <h2 id="activeDemands">0</h2>
+                <p>Active Demands</p>
+            </div>
+
+            <div class="stat-card">
+                <h2 id="hotspots">0</h2>
+                <p>Demand Hotspots</p>
+            </div>
+
+            <div class="stat-card">
+                <h2 id="topService">-</h2>
+                <p>Top Service</p>
+            </div>
+
+        </section>
+
+        <section class="create-demand">
+
+            <div class="section-heading">
+                <h2>Create New Demand</h2>
+            </div>
+
+            <div class="demand-form">
+
+    <div class="search-wrapper">
+
+        <input
+            type="text"
+            id="newDemandInput"
+            placeholder="Need a service? (e.g. Vegetable Vendor)"
+        >
+
+        <div id="searchResults" class="search-results"></div>
+<div id="demandError" class="demand-error"></div>
+
+    </div>
+
+    <button id="addDemandBtn">
+        Raise Demand
+    </button>
+
+</div>
+
+        </section>
+
+        <section class="demand-ranking">
+
+            <div class="section-heading">
+                <h2>Top Demanded Services</h2>
+            </div>
+
+            <div id="rankingList" class="ranking-list">
+
+
+            </div>
+
+        </section>
+
+        <section class="demand-list-section">
+
+            <div class="section-heading">
+                <h2>Demand Requests</h2>
+            </div>
+
+            <div id="demandGrid" class="demand-grid">
+
+
+            </div>
+
+        </section>
+
+        <section class="hotspot-section">
+
+            <div class="section-heading">
+                <h2>Demand Hotspots</h2>
+            </div>
+
+            <div class="hotspot-grid">
+
+                <div class="hotspot-card">
+                    <h3>🥦 Vegetable Vendors</h3>
+                    <span class="trend rising">Growing</span>
+                </div>
+
+                <div class="hotspot-card">
+                    <h3>💧 Water Tankers</h3>
+                    <span class="trend high">High Demand</span>
+                </div>
+
+                <div class="hotspot-card">
+                    <h3>🍦 Ice Cream Carts</h3>
+                    <span class="trend stable">Stable</span>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="js/demand.js"></script>
+
+</body>
+</html>
